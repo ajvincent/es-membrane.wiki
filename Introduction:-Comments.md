@@ -1,0 +1,1 @@
+This is a comments page for the project, in case [my weblog page announcing the project](https://alexvincent.us/blog/?p=908) doesn't allow comments.

@@ -1,1 +1,0 @@
-This is a comments page for the project, in case [my weblog page announcing the project](https://alexvincent.us/blog/?p=908) doesn't allow comments.  Please be courteous, and edit only your own comments.  Rude or inappropriate behavior will cause this page to go away, fast.
